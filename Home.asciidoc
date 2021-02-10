@@ -1,0 +1,16 @@
+Welcome to the LobbyMCPlus wiki!
+
+
+Use /lmc reload to reload the config
+Use /setspawn to set the spawn
+Use /spawn to teleport to spawn
+
+
+
+
+
+Requires Java 8 and ProtocolLib to run
+
+
+Basic scoreboard 
+PlaceholderAPI Support
